@@ -1,0 +1,1 @@
+As a user, I want to choose the type of ship to attack the enemy and set their different attributes. (Yuxiao Huang)
