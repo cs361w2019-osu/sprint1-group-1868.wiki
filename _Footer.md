@@ -1,1 +1,1 @@
-As a user, I want to choose ships that I want and place it on the grid completely.  (HaoChong Pan)
+As a user, I want to choose ships that I want so that I can place it on the grid completely.  (HaoChong Pan)
