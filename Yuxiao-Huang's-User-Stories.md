@@ -1,1 +1,1 @@
-As a user, I want to choose the type of ship to attack the enemy and set their different attributes. (Yuxiao Huang)
+As a user, I want to choose the positions of my ships and set their coordinate for displaying them. (Yuxiao Huang)
