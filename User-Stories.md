@@ -45,6 +45,6 @@ As a user, I want to choose the positions of my ships and set their coordinate f
 
 1. Choose which grid that I want to put the ship.
     1. Move the cursor of my mouse over the grid.
-    2. Check whether the chose grid. If the required grids of the ship exceed the limited number of the grid, I will receive the warning hint and reselect the position of my ship.
-4. Click on the grid for displaying the ship. Then I will receive the feedback of putting the ship.
+    2. Check whether the chose grid is valid, if the chose grid is out of the board, the player can't place the ship.
+2. Click on the grid to deploy the ship. Then the player will receive the feedback of putting the ship.
 ------------------------------------------------------------------------------------------------
