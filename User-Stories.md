@@ -15,7 +15,7 @@ As a creator, I want to make score competition so that players will know who has
 ------------------------------------------------------------------------------------------------
 Shile Song
 
-As a player, I want to get feedback after I choose the coordinates to fire, so that I can know if the coordinates are valid to fire or not.
+As a player, I want to choose the coordinates to fire and get feedback from the system, so that I can know if the coordinates are valid to fire or not.
 
 1. User left click a position to fire the shot. 
     1. If the user left click in his own map range, there is no change. 
@@ -41,7 +41,7 @@ As a player, I want to receive feedback from the system after a fire to a specif
 ------------------------------------------------------------------------------------------------
 Yuxiao Huang
 
-As a user, I want to choose the positions of my ships and set their coordinate for displaying them. (Yuxiao Huang)
+As a user, I want to choose the positions of my ships and set their coordinate for displaying them.
 
 1. Choose which grid that I want to put the ship.
     1. Move the cursor of my mouse over the grid.
