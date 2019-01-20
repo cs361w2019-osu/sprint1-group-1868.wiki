@@ -3,7 +3,9 @@ Haochong Pan
 
 As a player, I want to choose ships that I want so that I can place it on the grid completely.
 
-1. Click what types of ship that I need 
+1. Click what types of ship that I want to deploy.
+    1. If the type of ship already exists on the board, the ship can't be deployed.
+    2. If the type of ship not on the board, the ship can be deployed.
 2. Choose whether I want the ship to be vertical or horizontal 
 3. Place the ship on the grid properly 
 4. Check if the place I want the ship to be is on the board.
