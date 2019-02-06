@@ -17,7 +17,4 @@
 ![](https://drive.google.com/drive/u/0/my-drive/9.jpg)
 
 4. Haochong Pan
-
-![](https://drive.google.com/drive/u/0/my-drive/10.jpg)
-![](https://drive.google.com/drive/u/0/my-drive/11.jpg)
-![](https://drive.google.com/drive/u/0/my-drive/12.jpg)
+![](http://tinypic.com/r/fb9nr9/9)
