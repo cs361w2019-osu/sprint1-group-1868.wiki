@@ -1,6 +1,6 @@
 1. Yuxiao Hunag
 
-![](https://drive.google.com/drive/u/0/my-drive/1.pgn)
+![](https://user-images.githubusercontent.com/40868502/52378426-83c9c480-2a1c-11e9-8c56-aa93978680ad.PNG)
 ![](https://drive.google.com/drive/u/0/my-drive/2.pgn)
 ![](https://drive.google.com/drive/u/0/my-drive/3.pgn)
 
