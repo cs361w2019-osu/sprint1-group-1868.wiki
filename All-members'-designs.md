@@ -17,4 +17,4 @@
 ![](https://drive.google.com/drive/u/0/my-drive/9.jpg)
 
 4. Haochong Pan
-![]([![design-1.jpg](https://i.postimg.cc/Ls7Nk5Dd/design-1.jpg)](https://postimg.cc/t133pX8D))
+![]([url=https://postimg.cc/t133pX8D][img]https://i.postimg.cc/t133pX8D/design-1.jpg[/img][/url])
