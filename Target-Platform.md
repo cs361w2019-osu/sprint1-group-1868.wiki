@@ -1,0 +1,1 @@
+Our target platform is built for PC and laptop which with 16:9 screen. User can access the program by web browser and operate vim mouse. The target user is children and people who like two people against game.
