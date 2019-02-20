@@ -1,4 +1,5 @@
 ---HaoChong Pan
+
 As a creator, I want to set up 'captain’ quarters' for each ship so that players(opponent) have a higher chance of sinking a ship
            
 1. --Each kind of ships will be placed with a 'captain' quarter' in a different spot of a ship.
