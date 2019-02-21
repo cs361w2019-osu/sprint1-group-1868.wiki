@@ -15,9 +15,9 @@ If 'captain' quarter' is hit, no matter how many squares are left to been hit, t
 As a player, I want to Launch a "Sonar Pulse", so that I could have advantages on spotting opponent's ship.
 
 1. The sonar pulse should reveal a rhombus area on the board to show the information on the board:
-    i. If the square is a free square, then it should be displayed as gray.
-    ii. If the square is an occupied square (by ship), then it should be displayed as black.
-    iii. The "captain quarters" **shouldn't** be displayed by the sonar pulse.
+    1. If the square is a free square, then it should be displayed as gray.
+    2. If the square is an occupied square (by ship), then it should be displayed as black.
+    3. The "captain quarters" **shouldn't** be displayed by the sonar pulse.
 
 2. The sonar pulse could be deployed only **after** successfully sinking the first opponent's ship.
 
