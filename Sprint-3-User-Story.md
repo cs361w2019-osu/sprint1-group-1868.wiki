@@ -28,3 +28,11 @@ When finishing the raw development of the user story, the following test should 
     2. If the square in range of pulse, then the content should be displayed, except the captain quarters.
 
 ---------------------------------------------------------------------------------------------------------------------
+---Shile Song
+As a player I want to check whether the "captain" correct responding to each ship.
+1. Assume all ships are placed.
+2. When we first shoot a place, there is showing as "miss".
+3. We can re-shoot the place where is showed as "miss".
+4. Reminding the ship "sunk".
+
+----------------------------------------------------------------------------------------------------------------------
