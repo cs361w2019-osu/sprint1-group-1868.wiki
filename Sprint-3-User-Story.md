@@ -7,3 +7,8 @@ As a creator, I want to set up 'captain’ quarters' for each ship so that playe
 2. --Each 'captain quarter' only takes one square.
           
 If 'captain' quarter' is hit, no matter how many squares are left to been hit, the ship sunk immediately. 
+
+
+---Shiyao Wang
+
+As a player, I want to Launch a "Sonar Pulse", so that I could have advantages on spotting opponent's ship.
