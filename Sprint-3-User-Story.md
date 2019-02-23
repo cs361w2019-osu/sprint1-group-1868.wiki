@@ -29,6 +29,7 @@ When finishing the raw development of the user story, the following test should 
 
 ---------------------------------------------------------------------------------------------------------------------
 ---Shile Song
+
 As a player I want to check whether the "captain" correct responding to each ship.
 1. Assume all ships are placed.
 2. When we first shoot a place, there is showing as "miss".
@@ -36,3 +37,11 @@ As a player I want to check whether the "captain" correct responding to each shi
 4. Reminding the ship "sunk".
 
 ----------------------------------------------------------------------------------------------------------------------
+---Yuxiao Huang
+
+As a player I want to launch two sonar pulse in a game.
+1. The sonar pulse can be launched in anywhere.
+2. The influence range of sonar pulse is 3 and gradually delay.
+3. Player can see the opponent ships if the ship appears in the sonar pulse range.
+4. The opponent ships shown as color gray.
+5. Sonar pulse only can use two times in a game.
