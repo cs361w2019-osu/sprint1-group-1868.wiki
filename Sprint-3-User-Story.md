@@ -32,9 +32,10 @@ When finishing the raw development of the user story, the following test should 
 
 As a player I want to check whether the "captain" correct responding to each ship.
 1. Assume all ships are placed.
-2. When we first shoot a place, there is showing as "miss".
-3. We can re-shoot the place where is showed as "miss".
-4. Reminding the ship "sunk".
+2. When we first shoot a place where in the deck of the ship. There is showing as "miss".
+3. We can re-shoot the place where is showed as "miss" and signed captain's square.
+4. If player shoot captain's square several times and up to it's margin of tolerance.
+5. Reminding the ship "sunk".
 
 ----------------------------------------------------------------------------------------------------------------------
 ---Yuxiao Huang
