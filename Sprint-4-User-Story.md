@@ -9,6 +9,8 @@ As a player, I want to place a new type of ship.
    5. The fleet can move now, but each player only moves one position each time.
    6. The player can only move their fleet twice in a game.
 
+---------------------------------------------------------------
+
 ---Shiyao Wang
 
 As a player, I want to have a new type of ship, in order to have more fun during the game.
@@ -20,3 +22,5 @@ As a player, I want to have the ability to choose to place the "submarine" on th
 1. If the submarine was placed on the surface, it will just like any other ships.
 2. If the submarine was placed submerged, it could be placed "with" other normal ships but actually under them.
 3. If the submarine was submerged, it couldn't be hit by the normal attack, but only by the "space laser".
+
+----------------------------------------------------------------------
