@@ -14,6 +14,7 @@ As a player, I want to have a new type of ship, in order to have more fun during
 1. The ship was named as "submarines".
 2. The ship takes 5 grid on the board.
 3. The ship has one armored captain square at the head of it.
+
 As a player, I want to have the ability to choose to place the "submarine" on the surface or submerged, in order to give more possibilities for my fleet.
 1. If the submarine was placed on the surface, it will just like any other ships.
 2. If the submarine was placed submerged, it could be placed "with" other normal ships but actually under them.
