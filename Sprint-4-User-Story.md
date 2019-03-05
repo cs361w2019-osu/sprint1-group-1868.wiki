@@ -10,6 +10,7 @@ As a player, I want to place a new type of ship.
    6. The player can only move their fleet twice in a game.
 
 ---Shiyao Wang
+
 As a player, I want to have a new type of ship, in order to have more fun during the game.
 1. The ship was named as "submarines".
 2. The ship takes 5 grid on the board.
