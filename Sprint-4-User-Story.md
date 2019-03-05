@@ -27,4 +27,5 @@ As a creator, I want to make a new weapon so that players can use it to hit subm
 2. It will be available to use for players after they sunk at least one ship on opponent's player 
 3. It's able to hit both surface either above water or submerged. 
 4. Regular ship will be hit by 'space laser' too (i.e. Minesweeper, Battleship, ect).
+
 First of all, game will be started by players. Then they start hitting each other's board. player will be able to use new weapon "space laser" if they sunk at least one ship on opponent's board, if player trying to use the new weapon before that, they will be promoted to wait until they sunk one ship. This weapon basically will be used to hit submarine because submarine is not able to be hit if it's submerged.  
