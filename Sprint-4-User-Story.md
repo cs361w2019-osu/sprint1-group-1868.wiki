@@ -20,3 +20,10 @@ As a player, I want to have the ability to choose to place the "submarine" on th
 3. If the submarine was submerged, it couldn't be hit by the normal attack, but only by the "space laser".
 
 ----------------------------------------------------------------------
+
+---HaoChong Pan
+As a creator, I want to make a new weapon so that players can use it to hit submarine that is submerged.
+1. this new type of weapon is called "space laser"
+2. It will be available to use for players after they sunk at least one ship on opponent's player 
+
+First of all, game will be started by players. Then they start hitting each other's board, player will be able to use new weapon "space laser" if they sunk at least one ship on opponent's board. If player trying to use the new weapon before that, they will be promoted to wait until they sunk one ship.  
