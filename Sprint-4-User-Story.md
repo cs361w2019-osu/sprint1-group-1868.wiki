@@ -29,3 +29,17 @@ As a creator, I want to make a new weapon so that players can use it to hit subm
 4. Regular ship will be hit by 'space laser' too (i.e. Minesweeper, Battleship, ect).
 
 First of all, game will be started by players. Then they start hitting each other's board. player will be able to use new weapon "space laser" if they sunk at least one ship on opponent's board, if player trying to use the new weapon before that, they will be promoted to wait until they sunk one ship. This weapon basically will be used to hit submarine because submarine is not able to be hit if it's submerged.  
+
+--------------------------------------------------------------------------------------------------------------------------
+
+---Shile Song
+
+As a player, I want to move my fleet in the game so that it can make this game more strategic.
+1. Set up a new button named "move the fleet".
+2. Let user pick go East, South, West, or North.
+3. Player can only move their fleet after they sinking two enemy ships.
+4. Player can only move their fleet twice in a game.
+5. If player choose to move the fleet and pick the direction, fleet will move one grid following the direction.
+6. Check the margin error when player want to move the fleet.
+7. Check the overlap error when player want to move the fleet.
+8. When fleet move, non-sink ship will not replace the moved grid color. (If the moved grid is "Miss", after move is still "Miss")
