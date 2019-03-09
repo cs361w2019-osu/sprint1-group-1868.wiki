@@ -17,7 +17,7 @@ Shile Song
 
 State Diagram(After)
 
-https://user-images.githubusercontent.com/40868502/54078277-5752d380-427a-11e9-8c12-87ab4a993079.PNG
+![](https://user-images.githubusercontent.com/40868502/54078277-5752d380-427a-11e9-8c12-87ab4a993079.PNG)
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -25,4 +25,4 @@ Haochong Pan
 
 Sequence Diagram(After)
 
-https://user-images.githubusercontent.com/40868502/54078280-5f127800-427a-11e9-82bc-a1fd8087d917.png
+![](https://user-images.githubusercontent.com/40868502/54078280-5f127800-427a-11e9-82bc-a1fd8087d917.png)
