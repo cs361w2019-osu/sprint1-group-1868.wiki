@@ -19,6 +19,10 @@ As a player, I want to have the ability to choose to place the "submarine" on th
 2. If the submarine was placed submerged, it could be placed "with" other normal ships but actually under them.
 3. If the submarine was submerged, it couldn't be hit by the normal attack, but only by the "space laser".
 
+When development was finished, the following test should be applied to the program:
+1. If the player place submarine without submerging mode and with other ships, should return false.
+2. If the player place --------- with the submerged mode, should return true.
+
 ----------------------------------------------------------------------
 
 ---HaoChong Pan
