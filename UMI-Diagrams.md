@@ -4,6 +4,8 @@ Yuxiao Huang
 
 Class Diagram(Before)
 
+![](https://user-images.githubusercontent.com/40868502/54079156-d7356980-428b-11e9-8f2b-601f8f6322bb.jpg)
+
 --------------------------------------------------------------------------------------------------------------------------
 
 Shiyao Wang
